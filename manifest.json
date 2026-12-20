@@ -1,0 +1,13 @@
+{
+  "minecraft": "1.21.1",
+  "loader": "fabric",
+  "fabricLoader": "0.16.14",
+  "files": [
+    {
+      "path": "mods/harusafio-menu-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/HakuraCNA/mis-mods/main/harusafio-menu-1.0.0.jar.enc",
+      "sha256": "23820eb93ddacc5b9683668915ac68ff7a03ebd0ac5f95a9d2856a2b1700e9bb",
+      "enc": true
+    }
+  ]
+}
