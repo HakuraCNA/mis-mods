@@ -14,6 +14,12 @@
       "url": "https://github.com/HakuraCNA/mis-mods/releases/download/mods/harusafio-menu-1.0.0.jar.enc",
       "sha256": "23820eb93ddacc5b9683668915ac68ff7a03ebd0ac5f95a9d2856a2b1700e9bb",
       "enc": true
+    },
+    {
+      "path": "mods/plasmovoice-fabric-1.21.1-2.2.1.jar",
+      "url": "https://github.com/HakuraCNA/mis-mods/releases/download/mods/plasmovoice-fabric-1.21.1-2.2.1.jar.enc",
+      "sha256": "287b4199e1abdeb7fcdaaa3df69d099453f29aacaced05736be2211619729b7f",
+      "enc": true
     }
   ]
 }
