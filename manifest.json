@@ -8,12 +8,6 @@
       "url": "https://github.com/HakuraCNA/mis-mods/releases/download/mods/harusafio-menu-1.0.0.jar.enc",
       "sha256": "23820eb93ddacc5b9683668915ac68ff7a03ebd0ac5f95a9d2856a2b1700e9bb",
       "enc": true
-    },
-    {
-      "path": "mods/uwu.jar",
-      "url": "https://github.com/HakuraCNA/mis-mods/releases/download/mods/uwu.jar.enc",
-      "sha256": "0491f35b1cf4c91caef255c5f5428b6ff5f8bb60b60f26c304cd514ce0686e32",
-      "enc": false
     }
   ]
 }
