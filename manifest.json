@@ -13,7 +13,7 @@
       "path": "mods/uwu.jar",
       "url": "https://github.com/HakuraCNA/mis-mods/releases/download/mods/uwu.jar.enc",
       "sha256": "0491f35b1cf4c91caef255c5f5428b6ff5f8bb60b60f26c304cd514ce0686e32",
-      "enc": true
+      "enc": false
     }
   ]
 }
